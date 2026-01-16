@@ -1,0 +1,338 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background-color: #151515 !important
+}
+
+header{
+    background: #1D1D1D;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    padding: 0 15px 0 15px;
+}
+.logo_container{
+    margin-left: 50px;
+}
+
+.logo_container img{
+    width: 100px;
+    height: 100px;
+}
+
+.Nav_conatiner{
+    margin: 30px 0 0 30px;
+    display: flex;
+    justify-content: center;
+    width: 700px;
+}
+
+.Nav_conatiner nav ul{
+    display: flex;
+    gap: 20px;
+}
+
+.Nav_conatiner nav ul a {
+    text-decoration: none;
+    color: #FFFF;
+    font-weight: 600;
+    transition: 0.20s;
+}
+
+.Nav_conatiner nav ul a:hover{
+    color: #E63946;
+    text-shadow: 0 0 10px rgba(219, 29, 29, 0.555);
+}
+.action_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 50px;
+    gap: 10px;
+
+}
+
+.action_container a img{
+    width: 25px;
+    height: 25px;
+} 
+
+hr.vertical-line {
+    display: inline-block;       
+    width: 1px;                
+    height: 40px !important;                 
+    background-color: #ffff !important;  
+    border: none !important;     
+    margin: 0 10px;                    
+}
+
+.carosel {
+    width: 90%;          
+    height: 700px;         
+    margin: 30px auto;     
+    overflow: hidden;      
+    border-radius: 30px;      
+}
+
+.carosel .carousel-inner,
+.carosel .carousel-item,
+.carosel img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;   
+    border-radius: 30px;
+    background-color: #151515 !important;   
+}
+
+.navbar-wrapper {
+    margin-top: 20px;
+    display: flex;
+    background: #1D1D1D;
+    align-items: center;
+    padding: 10px;
+    position: sticky;
+    top: 0%;
+    z-index: 1000;
+}
+.nav-link.active {
+    color: #e2d4d5;
+    text-shadow: 0 0 8px rgba(230, 57, 70, 0.7);
+    background-color: #E63946;
+    border-radius: 25px;
+}
+
+.nav-scroller-content {
+    display: flex;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+}
+
+.nav-scroller-content::-webkit-scrollbar {
+    display: none;
+}
+
+.nav-scroller-content a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    white-space: nowrap;
+    padding: 15px 15px;
+    position: relative;
+}
+
+
+.nav-scroller-content a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 10px;
+    width: 0%;
+    height: 5px;
+    background:#ff7f50;
+}
+
+.nav-scroller-content a:hover{
+    color: #f3eeee;
+    text-shadow: 0 0 10px rgba(219, 29, 29, 0.555);
+}
+a:hover::before {
+    width: 100%;
+    transition: 0.8s;
+}
+
+.arrows {
+    background: none;
+    border: none;
+    color: aliceblue;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 40px;
+    color: rgb(234, 255, 0);
+    transition: 0.20s;
+}
+
+.arrows:hover{
+    color: #E63946;
+    text-shadow: 0 0 10px rgba(219, 29, 29, 0.555);
+}
+
+
+.spy-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap; 
+    flex-direction: column;
+    background-color: #171717;
+}
+
+.search-container {
+    width: 80%;
+    max-width: 600px;
+    margin: 30px auto;
+    display: flex;
+    background-color: #1D1D1D;   
+    border-radius: 30px;          
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5); 
+    overflow: hidden;
+}
+
+
+.search-input {
+    flex: 1;
+    padding: 12px 20px;
+    background: #151515;          
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: #aaaaaa; 
+    font-style: italic;
+}
+
+
+.search-btn {
+    background: linear-gradient(145deg, #e63946, #ff4b5c); 
+    border: none;
+    color: #fff;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+    background: linear-gradient(145deg, #ff4b5c, #e63946);
+    box-shadow: 0 5px 20px rgba(230, 57, 70, 0.6);
+    transform: scale(1.05);
+}
+
+@media screen and (max-width: 768px) {
+    .search-container {
+        width: 95%;
+    }
+}    
+.card_banner{
+    background-color: #171717;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:60%;
+    height: 190px;
+    margin:20px auto;  
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 5%;
+}
+
+.card_banner img{
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card{
+    width: 280px;
+    height: 530px;
+    position: relative;
+    overflow: visible;
+    background-color: transparent !important;
+    border: none;
+    box-shadow:0 10px 30px rgba(0,0,0,.6)
+}
+
+.card_inner{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    background: #222222;
+    padding: 15px;
+    border-radius: 20px;
+    border: 5px solid transparent;
+    box-shadow: 0 5px 5px rgba(0,0,0,0.12);
+    transition: transform 0.35s cubic-bezier(.4,0,.2,1),box-shadow 0.35s,border-color 0.35s;
+    will-change: transform;
+    color: #FFFF;
+}
+
+.card:hover .card_inner{
+    transform: scale(1.06);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+    border-color: #CC2E2E;
+    z-index: 10;
+}
+
+.card_img img{
+    width: 100% !important;
+    height: 250px;
+    border-radius: 20px 20px 20px 20px;
+    object-fit: cover;
+}
+
+.card_body{
+    padding: 5px;
+}
+
+.hh2{
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.card_body p{
+    margin: 8px 0;
+    font-size: 15px;
+    font-weight: 200;
+}
+
+.price h4{
+    font-size: 20px;
+    font-weight: 900;
+    margin-top: 15px;
+}
+
+.add_btn{
+    background-color: #CC2E2E;
+    border: 3px solid transparent;
+    width: 90%;
+    height: 40px;
+    border-radius: 15px;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;  
+    transition: all 0.3s ease;
+    transform-origin: center;
+}
+
+.add_btn:hover{
+    border-color: black;
+    transform: scale(1.05);
+}
